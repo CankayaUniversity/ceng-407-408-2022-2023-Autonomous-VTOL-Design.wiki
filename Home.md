@@ -17,6 +17,5 @@ Prof. Dr. Ahmet COŞAR
 # CONTENT
 
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1u-0Ddvhn6C6nEoKzoH2AzE5mcrRTiMjylJDpjanDgV0/edit?usp=sharing) 
-
-
+* Literature Review
 
