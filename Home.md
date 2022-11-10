@@ -1,4 +1,3 @@
-Welcome to the ceng-407-408-2022-2023-Autonomous-VTOL-Design wiki!
 
 # ADVISOR 
 Prof. Dr. Ahmet COŞAR
