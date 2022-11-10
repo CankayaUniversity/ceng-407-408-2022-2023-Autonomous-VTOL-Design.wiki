@@ -1,0 +1,20 @@
+Welcome to the ceng-407-408-2022-2023-Autonomous-VTOL-Design wiki!
+
+# ADVISOR 
+Prof. Dr. Ahmet COŞAR
+* http://www.cankaya.edu.tr/akademik_birimler/cv/Prof.Dr.AhmetCO%C5%9EAR.html
+* [cosar@cankaya.edu.tr](mailto:cosar@cankaya.edu.tr)
+
+
+
+***
+
+# TEAM MEMBERS
+* [Göktuğ GÜMÜŞ](https://github.com/goktugg234)-201611024
+* [Hasan Ayberk AYDEMİR](https://github.com/aydemir89)-201911408
+
+***
+
+# CONTENT
+* 
+
