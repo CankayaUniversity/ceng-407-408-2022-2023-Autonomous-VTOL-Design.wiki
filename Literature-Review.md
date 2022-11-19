@@ -13,11 +13,11 @@ The aim of this project is to develop an unmanned aerial vehicle, to design a sy
 
 
 ## **VTOL**
-* ### **What is VTOL?**
+### **What is VTOL?**
 A vertical takeoff and landing (VTOL) aircraft is a vehicle that can depart, hover and land vertically. This includes fixed-wing aircrafts with the ability to take off and touch down vertically as well as helicopters or other aircraft with powered rotors.
 VTOL aircrafts' ability to take off and land vertically as well as hover, fly slowly and land in small spaces distinguishes it from the conventional aircraft. 
 
-* ### **What are VTOL used for?**
+### **What are VTOL used for?**
 **1. Health**
 
 > UAV VTOL technology can help the health industry improve care delivery and safety with
@@ -33,7 +33,7 @@ VTOL aircrafts' ability to take off and land vertically as well as hover, fly sl
 > In order to meet the rapid growth of the world population and to meet the increasing personal needs, many organizations from the past to the present have preferred different ways to deliver their products to their customers around the world. The use of UAV VTOLs and drones for delivery has often become the preferred choice to ensure fast and reliable delivery and reduce cost.
 
 
-* ### **Included Systems to VTOL**
+### **Included Systems to VTOL**
 
 There are many systems included to  UAV VTOL such as image processing, target detection, object tracking, mapping, autonomous landing and taking of, patrolling and autonomous flight.
 
@@ -65,6 +65,14 @@ versatility, repeatability and the preservation of original data precision. The 
 * Image segmentation
 * Feature extraction
 * Image classification
+
+
+### History of Image Processing
+
+
+Many of the techniques of digital image processing, or digital picture processing as it often was called, were developed in the 1960s, at Bell Laboratories, the Jet Propulsion Laboratory, Massachusetts Institute of Technology, University of Maryland, and a few other research facilities, with application to satellite imagery, wire-photo standards conversion, medical imaging, videophone, character recognition, and photograph enhancement. The purpose of early image processing was to improve the quality of the image. It was aimed for human beings to improve the visual effect of people. In image processing, the input is a low-quality image, and the output is an image with improved quality. Common image processing include image enhancement, restoration, encoding, and compression. The first successful application was the American Jet Propulsion Laboratory (JPL). They used image processing techniques such as geometric correction, gradation transformation, noise removal, etc. on the thousands of lunar photos sent back by the Space Detector Ranger 7 in 1964, taking into account the position of the sun and the environment of the moon. The impact of the successful mapping of the moon's surface map by the computer has been a huge success. Later, more complex image processing was performed on the nearly 100,000 photos sent back by the spacecraft, so that the topographic map, color map and panoramic mosaic of the moon were obtained, which achieved extraordinary results and laid a solid foundation for human landing on the moon.
+
+The cost of processing was fairly high, however, with the computing equipment of that era. That changed in the 1970s, when digital image processing proliferated as cheaper computers and dedicated hardware became available. This led to images being processed in real-time, for some dedicated problems such as television standards conversion. As general-purpose computers became faster, they started to take over the role of dedicated hardware for all but the most specialized and computer-intensive operations. With the fast computers and signal processors available in the 2000s, digital image processing has become the most common form of image processing, and is generally used because it is not only the most versatile method, but also the cheapest.
 
 **2. Target Detection**
 
@@ -103,7 +111,40 @@ the field displayed and the planned operations can be done in a much shorter tim
 * Correcting images by uploading them to the software and obtaining other products and maps.
 
 
+### **Types of VTOL**
 
+* Tilt Wing Rotor VTOL
+* Tiltrotor VTOL
+* Tilting ducted fan VTOL
+* Tilt jet VTOL
+* Aerodyne VTOL
+* Thrust vector-controlled VTOL
+
+> **1. Tilt Wing Rotor VTOL**
+
+Tilt wing rotor aircraft is a type of VTOL as it takes-off and land vertically. It has a horizontal wing for conventional forward flight and it rotates during vertical take-off and landing. These types of aircraft utilize the power of the engine more efficiently in lifting the aircraft but they have less hovering capacity and more susceptible to wind gusts as it has a large area to interact with air during its forward flight.
+
+
+> **2. Tiltrotor VTOL**
+
+In this type of VTOL, the propeller remains vertical during the take-off and landing like a helicopter but as the speed of aircraft increases the propellers aligns themselves in the forward direction and provide a forward motion thrust. These aircraft are different from tilt-wing aircraft because in this VTOL the only rotor rotates instead of the whole wing.
+
+> **3. Tilting ducted fan VTOL**
+
+In this type of VTOL there are annular-shaped ductswhich accommodate the rotors. These types of VTOL exhibit high cruise speed and high hovering efficiency.
+
+> **4. Tilt jet VTOL**
+
+This type of VTOL configuration is similar to the tilt-rotor as it has jet engines on both corners of the horizontal wing which can move from vertical to
+the horizontal position. These types of aircraft can easily perform VTOL action.
+
+> **5. Aerodyne VTOL**
+
+It is the first wingless vertical take-off and landing aircraft. In this configuration, there is a ducted rotor which generates the thrust and lift or both for the flight. In the rear part, it has a conventional tail for forwarding flight.
+
+> **6. Thrust vector-controlled VTOL**
+
+In this VTOL aircraft vectoring is used to develop a vertical take-off and landing thrust. Vectoring is a phenomenon which is utilized to change the direction of thrust. Now, this vectoring is used in fighter jets also. 
 
 
 
