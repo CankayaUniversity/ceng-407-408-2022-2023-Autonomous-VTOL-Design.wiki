@@ -17,5 +17,5 @@ Prof. Dr. Ahmet COŞAR
 # CONTENT
 
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1u-0Ddvhn6C6nEoKzoH2AzE5mcrRTiMjylJDpjanDgV0/edit?usp=sharing) 
-* Literature Review
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Literature-Review)
 
