@@ -192,6 +192,16 @@ One of the most significant benefits of using flight simulation is the ability t
 
 Whether it’s used to learn something new, maintain proficiency, or practice emergency procedures, flight simulation is a powerful tool for pilots of all experience levels. Best of all, simulation training can be fun! On days when you can’t get into the air, flight simulation is an effective and affordable way to sharpen your skills, enhance safety, and enjoy flying without ever leaving the ground.
 
+### **5.3-Gamification of Flight Simulators**
+
+Despite all the technological improvements currently available in aeronautical training, most accidents still have non-technical skills as contributing factors. In recent years, the International Civil Aviation Organization has been promoting a new training paradigm for crew performance that integrates all kinds of relevant skills, both technical and non-technical. The content of each training session is adapted to the specific improvement needs of each pilot, based on the data obtained in both real operations and simulations, instead of using stereotyped training scripts. This paradigm is called Evidence-Based Training. The assessment of non-technical pilot performance in these changing scenarios is complex, being highly dependent on the experience of the flight instructor. A proof of concept of such an application has been created and tested by aviation personnel directly involved in this type of training. The results show that the use of gamification( for flight instructors training in the assessment of pilot’s non-technical competencies is a promising line of work. Furthermore, some recommendations are extracted from this study that can serve as design guidelines for similar projects.
+
+### **5.4-AirSim Flight Simulators**
+
+AirSim (Aerial Informatics and Robotics Simulation) is an open-source, cross platform simulator for drones, ground vehicles such as cars and various other objects, built on Epic Games’ proprietary Unreal Engine 4 as a platform for AI research. It is developed by Microsoft and can be used to experiment with deep learning, computer vision and reinforcement learning algorithms for autonomous vehicles. This allows testing of autonomous solutions without worrying about real-world damage.
+
+AirSim provides some 12 kilometers of roads with 20 city blocks and APIs to retrieve data and control vehicles in a platform independent way. The APIs are accessible via a variety of programming languages, including C++, C#, Python and Java. AirSim supports hardware-in-the-loop with driving wheels and flight controllers such as PX4 for physically and visually realistic simulations. The platform also supports common robotic platforms, such as Robot Operating System (ROS). It is developed as an Unreal plug-in that can be dropped into any Unreal environment. An experimental release for a Unity plug-in is also available.
+
 ## 6-Conclusion
 
 ***
