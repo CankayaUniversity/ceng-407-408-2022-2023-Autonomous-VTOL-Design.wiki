@@ -146,10 +146,27 @@ It is the first wingless vertical take-off and landing aircraft. In this configu
 
 In this VTOL aircraft vectoring is used to develop a vertical take-off and landing thrust. Vectoring is a phenomenon which is utilized to change the direction of thrust. Now, this vectoring is used in fighter jets also. 
 
-
-
 ***
 
+## **Flight Simulators**
+### **What Is Flight Simulator?**
 
+A drone flight simulator is a computer-based software designed to replicate the experience of flying a drone in real life. In a flight simulator, you use a controller connected to the computer in order to control the drone on-screen. In most cases, you run a flight simulator on a Mac or PC, although in some cases you can use a tablet or smartphone for your flight simulation. Most flight simulators will allow you to select the type of drone you are simulating, and choose flight modes based on the skills you want to develop. 
+
+There are two main different types of flight simulator programs out there, intended for different purposes. Any drone flight simulator can help you improve your flying, but different ones target different types of flight skills. 
+
+* The first type aims to help train commercial drone pilots and improve their skills with inspections, photography, videography, etc. 
+* The second type, and these are probably the most plentiful, are aimed at providing an introduction to or improving FPV drone racing skills.
+
+Some of the most popular flight simulators are:
+* Liftoff by Immersion RC
+* Velocidrone
+* FPV Freerider App
+* DRL Sim 3.0 Drone Racing Simulator
+* FPV Air 2
+* DJI Drone Simulator
+* Zephyr Drone Simulator
+* droneSimPro Drone Flight Simulator
+* RealFlight RF9.5 Drone Simulator
 
 
