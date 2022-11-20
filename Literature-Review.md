@@ -14,8 +14,7 @@ Currently, the spread of self-driving vehicles is progressing rapidly in various
 
 ## **3- VTOL**
 ### **3.1- What is VTOL?**
-A vertical takeoff and landing (VTOL) aircraft is a vehicle that can depart, hover, and land vertically. This includes fixed-wing aircraft with the ability to take off and touch down vertically, as well as helicopters or other aircraft with powered rotors.
-VTOL aircrafts' ability to take off and land vertically as well as hover, fly slowly and land in small spaces distinguishes it from the conventional aircraft.[1]
+A vertical take-off landing( VTOL) aircraft is a vehicle that can depart, hang, and land vertically. This includes fixed- sect aircraft with the capability to take off and touch down vertically, as well as copters or other aircraft with powered rotors. VTOL aircrafts' capability to take off and land vertically as well as hang, fly sluggishly and land in small spaces distinguishes it from the conventional aircraft.[1]
 
 ### **3.2- What are VTOL used for?**
 **3.2.1- Health**
