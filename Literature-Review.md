@@ -169,6 +169,29 @@ Some of the most popular flight simulators are:
 * droneSimPro Drone Flight Simulator
 * RealFlight RF9.5 Drone Simulator
 
+### **5.2-Why Are Flight Simulators Used?**
+> Enhance Training
+
+Modern flight simulators make it possible for pilots to learn both basic and advanced skills. Most student pilots use flight simulation to enhance their flying lessons, but experienced pilots can benefit from simulation training, too. Today’s modern flight simulators now offer customized options to augment training for different types of aircraft and ratings. For example, Redbird Flight Simulations recently developed a new full-motion training device equipped with amphibious Wipaire floats designed to address the unique training requirements for floatplane pilots.
+
+> Maintain Troficiency
+
+Great pilots know the value of proficiency. Maintaining a high level of proficiency will strengthen your skills, reduce safety risks, and ultimately help you become a better pilot. Flight simulators provide a cost-effective way for pilots to practice both routine and rarely-used skills. With simulator training, you can refine your skills in a variety of different flight scenarios that can be tailored to your specific goals.
+
+> Practice ATC Communication
+
+Learning the fundamentals of radio communication can be intimidating for student pilots, and even veteran pilots may sometimes struggle to keep up with the fast pace of ATC communication. Luckily, there are many simulation options available to help pilots practice proper radio technique and master the ATC communication skills needed for safe flying.
+
+> Improve Navigation Skills
+
+Simulation can also help pilots improve and enhance both VFR and IFR navigation skills. If you’re planning a cross-country trip or flying to an unfamiliar airport, you can use a simulator to practice flying the route ahead of time. Simulators can also make it easier to practice entering and executing instrument procedures using onboard navigational devices and equipment.
+
+> Mitigate Risk
+
+One of the most significant benefits of using flight simulation is the ability to practice handling in-flight emergencies and risky situations without the threat of any true danger. In a simulated flight, you have the freedom to make mistakes that might be impossible to survive in the “real world.” Using simulation to practice identifying, assessing, and mitigating risk will help you learn how to avoid dangerous situations in the first place. Overall, flight simulation is a valuable way to practice dealing with emergency procedures in a low-stress environment.
+
+Whether it’s used to learn something new, maintain proficiency, or practice emergency procedures, flight simulation is a powerful tool for pilots of all experience levels. Best of all, simulation training can be fun! On days when you can’t get into the air, flight simulation is an effective and affordable way to sharpen your skills, enhance safety, and enjoy flying without ever leaving the ground.
+
 ## 6-Conclusion
 
 ***
