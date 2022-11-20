@@ -2,46 +2,46 @@
 # **Contents**
 
 ## **1- Abstract**
-Autonomous VTOL Design aims at fully autonomous flight, image processing by acquiring the information necessary for object identification, tracking the identified object in a specified plane and speed, and patrolling on a specified route. It's an interdisciplinary project. The aim is to use the simulator to develop an aircraft so that it can perform certain tasks fully autonomously. Reasons for using his VTOL in this design include points such as adaptation to environmental conditions, difficulty of landing and taking off from the ground, acquisition of high-resolution images and processing of those images, high speed and ease of use. will be Today, there are many examples of vtol being widely used in autonomous flight systems, and its scope is growing. VTOL is used to ensure life safety in situations resulting from natural disasters such as wildfires, floods, earthquakes and landslides. It helps create solutions for disaster-related problems such as:  Real-time information dissemination, photographing the state of the area, and determining the number of people. We can also escort ships for military purposes and provide military-related feedback such as:  Number of soldiers, types of military weapons and vehicles used, number of civilians and soldiers wounded, etc.
+Autonomous VTOL Design aims at fully autonomous flight, image processing by acquiring the information necessary for object identification, tracking the identified object at a specified plane and speed, and patrolling on a specified route. It's an interdisciplinary project. The aim is to use the simulator to develop an aircraft so that it can perform certain tasks fully autonomously. Reasons for using his VTOL in this design include points such as adaptation to environmental conditions, difficulty of landing and taking off from the ground, acquisition of high-resolution images and processing of those images, high speed, and ease of use. will be Today, there are many examples of VTOL being widely used in autonomous flight systems, and its scope is growing. VTOL is used to ensure life safety in situations resulting from natural disasters such as wildfires, floods, earthquakes, and landslides. It helps create solutions for disaster-related problems such as real-time information dissemination, photographing the state of the area, and determining the number of people. We can also escort ships for military purposes and provide military-related feedback such as the number of soldiers, types of military weapons and vehicles used, number of civilians and soldiers wounded, etc.
 
 ***
 
 
 ## **2- Introduction**
-Currently, the spread of self-driving vehicle is progressing rapidly in various fields. The desire to reduce human error in areas such as health, education, warfare, sustainable operating models and reaching goals as quickly as possible are just some of the reasons behind the widespread deployment of self-driving vehicles. The use of self-driving cars can be divided into air, land and sea. VTOL designs are based on the principles of unmanned aerial vehicles and the use of autonomous vehicles in the air. The goal of this project is to develop an unmanned aerial vehicle, build a system to automatically perform vertical take-off and landing mechanisms, enable object detection through image processing capabilities, and track this object with specific speed and distance criteria.
+Currently, the spread of self-driving vehicles is progressing rapidly in various fields. The desire to reduce human error in areas such as health, education, and warfare; sustainable operating models; and reaching goals as quickly as possible are just some of the reasons behind the widespread deployment of self-driving vehicles. The use of self-driving cars can be divided into air, land, and sea. VTOL designs are based on the principles of unmanned aerial vehicles and the use of autonomous vehicles in the air. The goal of this project is to develop an unmanned aerial vehicle, build a system to automatically perform vertical take-off and landing mechanisms, enable object detection through image processing capabilities, and track this object with specific speed and distance criteria.
 
 ***
 
 ## **3- VTOL**
 ### **3.1- What is VTOL?**
-A vertical takeoff and landing (VTOL) aircraft is a vehicle that can depart, hover and land vertically. This includes fixed-wing aircrafts with the ability to take off and touch down vertically as well as helicopters or other aircraft with powered rotors.
+A vertical takeoff and landing (VTOL) aircraft is a vehicle that can depart, hover, and land vertically. This includes fixed-wing aircraft with the ability to take off and touch down vertically, as well as helicopters or other aircraft with powered rotors.
 VTOL aircrafts' ability to take off and land vertically as well as hover, fly slowly and land in small spaces distinguishes it from the conventional aircraft.[1]
 
 ### **3.2- What are VTOL used for?**
 **3.2.1- Health**
 
-> UAV VTOL technology is helping the healthcare industry improve care and security in terms of rapidly delivering vaccines, medicines and other medical supplies to areas needed to prevent outbreaks of deadly epidemics in a timely manner.  Helps transport sick and injured people to medical facilities quickly and safely.[2]
+> UAV VTOL technology is helping the healthcare industry improve care and security in terms of rapidly delivering vaccines, medicines, and other medical supplies to areas needed to prevent outbreaks of deadly epidemics in a timely manner. Helps transport sick and injured people to medical facilities quickly and safely.[2]
 
 **3.2.2- Education**
 
-> Today, departments providing training in the fields of aviation, machinery, electricity and software in universities widely use drone and VTOL vehicle technologies to use the data they test in real-time simulations and to test possible new situations. The fact that the vehicles used are exposed to different external factors in real airspaces or simulation environments makes the experiences of the students more realistic and reliable.[3][4]
+> Today, departments providing training in the fields of aviation, machinery, electricity, and software in universities widely use drone and VTOL vehicle technologies to use the data they test in real-time simulations and to test possible new situations. The fact that the vehicles used are exposed to different external factors in real airspace or simulation environments makes the experiences of the students more realistic and reliable.[3][4]
 
 **3.2.3- Delivery**
 
-> In order to meet the rapid growth of the world population and to meet the increasing personal needs, many organizations from the past to the present have preferred different ways to deliver their products to their customers around the world. The use of UAV VTOLs and drones for delivery has often become the preferred choice to ensure fast and reliable delivery and reduce cost.[5]
+> In order to meet the rapid growth of the world population and the increasing personal needs, many organizations from the past to the present have preferred different ways to deliver their products to their customers around the world. The use of UAVs, VTOLs, and drones for delivery has often become the preferred choice to ensure fast and reliable delivery and reduce cost.[5]
 
 
 ### **3.3- Included Systems to VTOL**
 
-There are many systems included to  UAV VTOL such as image processing, target detection, object tracking, mapping, autonomous landing and taking of, patrolling and autonomous flight.
+There are many systems included in UAV VTOL, such as image processing, target detection, object tracking, mapping, autonomous landing and takeoff, patrolling, and autonomous flight.
 
 
 **3.3.1- Image Processing**
 
-Various techniques have been developed in Image Processing during the last four to five decades. Most of the
-techniques are developed for enhancing images obtained from unmanned spacecrafts, space probes and military
-reconnaissance flights. Image Processing systems are becoming popular due to easy availability of powerful personnel
-computers, large size memory devices, graphics software etc. Image Processing is used in various applications such
+Various techniques have been developed in image processing during the last four to five decades. Most of the
+Techniques are developed for enhancing images obtained from unmanned spacecraft, space probes, and military
+reconnaissance flights. Because of the easy availability of powerful personnel, image processing systems are becoming increasingly popular.
+computers, large-size memory devices, graphics software, etc. Image processing is used in various applications, such as
 as[6]:
 
 * Remote Sensing
@@ -56,8 +56,8 @@ as[6]:
 * Graphic arts
 * Printing Industry
 
-numbers represented by a finite number of bits. The principle advantage of Digital Image Processing methods is its
-versatility, repeatability and the preservation of original data precision. The various Image Processing techniques are:
+numbers represented by a finite number of bits. The principle advantage of digital image processing methods is their
+versatility, repeatability, and the preservation of original data precision. The various image processing techniques are:
 * Image preprocessing
 * Image enhancement
 * Image segmentation
@@ -67,11 +67,11 @@ versatility, repeatability and the preservation of original data precision. The 
 
 > ### History of Image Processing
 
-Digital image processing, or digital image processing as it is often called, was developed in the 1960s at Bell Labs, Jet Propulsion Laboratory, Massachusetts Institute of Technology, University of Maryland, and several other research institutes. Application to satellite imagery, conversion from wire photo standards, medical imaging, video telephony, character recognition, photo enhancement. The purpose of early image processing was to improve image quality. It is intended to improve the human visual impact. In image processing, the input is a lower quality image and the output is an improved quality image. Common image processing includes image enhancement, decompression, encoding, and compression. The first successful application was at the Jet Propulsion Laboratory (JPL) in the USA. Taking into account the position of the Sun and the lunar environment, they applied image processing such as geometric correction, gradient transformation, and noise reduction to thousands of lunar photographs returned by Space Detector Ranger 7 in 1964. used technology. The effect of the successful computer mapping of the lunar map was a resounding success. More complex image processing was then performed on the approximately 100,000 photos returned from the spacecraft, resulting in topographic maps, color maps, and panoramic mosaics of the Moon. This yielded excellent results and laid a solid foundation for human landings on the lunar formed Moon. However, the processing costs of the computer equipment of the time were rather high. Things changed in the 1970s when digital imaging became more prevalent and cheaper computers and specialized hardware became available. This allowed the images to be processed in real time for certain issues such as TV standard conversion. As general-purpose computers have gotten faster, they have assumed the role of dedicated hardware for all but the most specialized and computationally intensive operations. With the availability of fast computers and signal processors in the 2000s, digital image processing became the most popular form of image processing and is widely used because it is not only the most versatile but also the cheapest method[7].
+Digital image processing, or "digital image processing," as it is often called, was developed in the 1960s at Bell Labs, the Jet Propulsion Laboratory, the Massachusetts Institute of Technology, the University of Maryland, and several other research institutes. Application to satellite imagery, conversion from wire photo standards, medical imaging, video telephony, character recognition, and photo enhancement The purpose of early image processing was to improve image quality. It is intended to improve human visual impact. In image processing, the input is a lower-quality image, and the output is an image of improved quality. Common image processing includes image enhancement, decompression, encoding, and compression. The first successful application was at the Jet Propulsion Laboratory (JPL) in the USA. Taking the position of the sun and the lunar environment into account, they applied image processing such as geometric correction, gradient transformation, and noise reduction to thousands of lunar photographs returned by Space Detector Ranger 7 in 1964. used technology. The successful computer mapping of the lunar map was a resounding success. More complex image processing was then performed on the approximately 100,000 photos returned from the spacecraft, resulting in topographic maps, color maps, and panoramic mosaics of the Moon. This yielded excellent results and laid a solid foundation for human landings on the lunar surface. However, the processing costs of the computer equipment of the time were rather high. Things changed in the 1970s when digital imaging became more prevalent and cheaper computers and specialized hardware became available. This allowed the images to be processed in real time for certain issues, such as TV standard conversion. As general-purpose computers have gotten faster, they have assumed the role of dedicated hardware for all but the most specialized and computationally intensive operations. With the availability of fast computers and signal processors in the 2000s, digital image processing became the most popular form of image processing and is widely used because it is not only the most versatile but also the cheapest method[7].
 
 **3.3.2- Target Detection**
 
-Researchers have achieved impressive results in computer vision through the development of deep learning algorithms, hardware requirements, and dataset availability. Object recognition in particular is one of the most important research directions in computer vision, and a number of target recognition techniques have recently been developed. Targets in a scene vary in size, so finding and recognizing targets at different scales is more important. Small object detection and localization errors are challenging and exciting challenges in the task of object identification. It captures the interest of researchers and motivates them to improve task performance of airborne object detection and tracking to keep pace with increased human effort and minimize efficiency. Deep detection models were developed to address the challenges associated with broad object detection, but have contributed to the success of small object detection at a particular level. To improve the detection performance of targets of different sizes, a multi-scale target detection algorithm that uses multi-scale detection training with modified candidate box screening rules is essential. Various target identification techniques are[8]:
+Researchers have achieved impressive results in computer vision through the development of deep learning algorithms, hardware requirements, and dataset availability. Object recognition in particular is one of the most important research directions in computer vision, and a number of target recognition techniques have recently been developed. Targets in a scene vary in size, so finding and recognizing targets at different scales is more important. Small object detection and localization errors are challenging and exciting challenges in the task of object identification. It captures the interest of researchers and motivates them to improve the task performance of airborne object detection and tracking to keep pace with increased human effort and minimize efficiency. Deep detection models were developed to address the challenges associated with broad object detection but have contributed to the success of small object detection at a particular level. To improve the detection performance of targets of different sizes, a multi-scale target detection algorithm that uses multi-scale detection training with modified candidate box screening rules is essential. Various target identification techniques include[8]:
 
 * Computer Vision
 * Convolutional Neural Network (CNN)
@@ -93,8 +93,7 @@ Object tracking is an application of deep learning where the program takes an in
 
 
 Mapping provides access to a wide variety of information about the region and has been used since the past. First of all
-The photographs required for mapping were obtained using terrestrial methods and later, as technology developed, from the air. The air mapping method uses balloons first, then airplanes, and with emergence
-it began to be used from UAVs.
+The photographs required for mapping were obtained using terrestrial methods and later, as technology developed, from the air. The air mapping method uses balloons first, then airplanes, and with emergence it began to be used by UAVs.
 UAVs are used in today's technology in many fields. One of these areas is topographic mapping and 3D acquisition.
 Combine and model aerial photography and UAVs. This saved map provides access to a lot of information about
 Specified fields and planned operations can be performed in much less time and at a lower cost. In general, the steps for mapping with UAV are[11]:
@@ -192,15 +191,15 @@ Despite all the technological improvements currently available in aeronautical t
 
 ### **4.4- AirSim Flight Simulators**
 
-AirSim (Aerial Informatics and Robotics Simulation) is an open-source, cross platform simulator for drones, ground vehicles such as cars and various other objects, built on Epic Games’ proprietary Unreal Engine 4 as a platform for AI research. It is developed by Microsoft and can be used to experiment with deep learning, computer vision and reinforcement learning algorithms for autonomous vehicles. This allows testing of autonomous solutions without worrying about real-world damage.
+AirSim (Aerial Informatics and Robotics Simulation) is an open-source, cross platform simulator for drones, ground vehicles such as cars, and various other objects, built on Epic Games’ proprietary Unreal Engine 4 as a platform for AI research. It is developed by Microsoft and can be used to experiment with deep learning, computer vision, and reinforcement learning algorithms for autonomous vehicles. This allows the testing of autonomous solutions without worrying about real-world damage.
 
-AirSim provides some 12 kilometers of roads with 20 city blocks and APIs to retrieve data and control vehicles in a platform independent way. The APIs are accessible via a variety of programming languages, including C++, C#, Python and Java. AirSim supports hardware-in-the-loop with driving wheels and flight controllers such as PX4 for physically and visually realistic simulations. The platform also supports common robotic platforms, such as Robot Operating System (ROS). It is developed as an Unreal plug-in that can be dropped into any Unreal environment. An experimental release for a Unity plug-in is also available[16].
+AirSim provides some 12 kilometers of roads with 20 city blocks and APIs to retrieve data and control vehicles in a platform independent way. The APIs are accessible via a variety of programming languages, including C++, C#, Python, and Java. AirSim supports hardware-in-the-loop with driving wheels and flight controllers such as the PX4 for physically and visually realistic simulations. The platform also supports common robotic platforms, such as the Robot Operating System (ROS). It is developed as an Unreal plug-in that can be dropped into any Unreal environment. An experimental release for a Unity plug-in is also available [16].
 
 ***
 
 ## 5-Conclusion
 
-UAV VTOL technology is used in many areas such as health, education, transportation and delivery today. Although it has various features such as weight, speed, working radius; They can be shaped according to the required usage area with features such as image processing, target detection, object tracking, mapping. The use of drones continues to spread around the world in order to find solutions to daily life problems such as detection of forest fires, traffic and road conditions, debris caused by earthquakes, patrolling for security purposes. The point we want to focus on in our project is to create a UAV VTOL that follows the object it identifies, using image processing and target identification features.
+UAV VTOL technology is used today in many areas such as health, education, transportation, and delivery. Although it has various features such as weight, speed, and working radius, they can be shaped according to the required usage area with features such as image processing, target detection, object tracking, and mapping. The use of drones continues to spread around the world in order to find solutions to daily life problems such as the detection of forest fires, traffic and road conditions, debris caused by earthquakes, and patrolling for security purposes. The point we want to focus on in our project is to create a UAV VTOL that follows the object it identifies, using image processing and target identification features.
 
 ***
 
