@@ -20,3 +20,4 @@ Prof. Dr. Ahmet COŞAR
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Literature-Review)
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Software-Requirements-Specifications)
 * [Project Web Page](https://ayberkaydemir8901.wixsite.com/vtol-drone-simulatio)
+* [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Software-Design-Description)
