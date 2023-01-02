@@ -95,4 +95,13 @@ All of the software tools that will be used in our system are listed below:
 >- Sequence Diagram for MoveOnPath
 ![WhatsApp Image 2023-01-02 at 05 16 45 (1)](https://user-images.githubusercontent.com/62307840/210191100-4c43ea0f-3434-45ad-ba25-1403d4eff2ed.jpeg)
 
+## 4.2. User Interface Design
+### 4.2.1 Target Detection User Interface
+![WhatsApp Image 2023-01-02 at 05 19 18](https://user-images.githubusercontent.com/62307840/210191163-fa0bc22e-2dac-4ec1-8f44-a815c7735f96.jpeg)
+### 4.2.2 Takeoff Landing User Interface
+![WhatsApp Image 2023-01-02 at 05 19 18 (1)](https://user-images.githubusercontent.com/62307840/210191196-d755150a-ef8f-4dba-b4ac-7081e8b7a7f2.jpeg)
+### 4.2.3 MoveOnPart User Interface
+![WhatsApp Image 2023-01-02 at 05 19 18 (2)](https://user-images.githubusercontent.com/62307840/210191213-6515204a-b022-4e7a-a60f-dfb23c7bb49d.jpeg)
+
+
 
