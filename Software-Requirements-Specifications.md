@@ -23,13 +23,13 @@ Tern | Definition
 Actor | An actor can be user like a drone.It can be also another software system that interacts with the system
 AirSim | AirSim provides a high-fidelity, physics-based simulation of drones, which allows you to test and develop drone applications, such as autonomous flight, in a safe and cost-effective way.
 AirSim Python_Client | The AirSim Python client is a set of Python APIs that allows you to interact with the AirSim simulated environment. You can use these APIs to control the behavior of the simulated drone, as well as to retrieve data from the simulated environment, such as images, sensor readings, and pose information.
-PX4 | Dronlar için açık kaynaklı bir uçuş kontrol yazılımı platformu olan PX4 otopilot. Bu, bir PX4 otopilot tarafından kontrol edilen bir dronun uçuşunu simüle etmek için AirSim'i kullanmanızı sağlar.
+PX4 | PX4 autopilot, an open source flight control software platform for drones. This allows you to use AirSim to simulate the flight of a drone controlled by a PX4 autopilot.
 QGroundControl | QGroundControl is ground control station (GCS) software that allows you to monitor and control a drone in flight.
 VTOL Drone | AirSim API,  provides a set of methods and properties that allow you to control the drone's movement, orientation, and sensor readings, as well as to retrieve data from the simulated environment.
 
 </div><br /></b>
 ### 1.3.3 User Characteristics
-### 1.3.3.1 Drone
+#### 1.3.3.1 Drone
 In AirSim, you can control the behavior of a simulated drone using the AirSim API. The API provides a set of methods and properties that allow you to control the drone's movement, orientation, and sensor readings, as well as to retrieve data from the simulated environment.The behavior of the drone is given below:
 
 Movement: You can use the moveByVelocity method to move the drone in a certain direction at a specific speed, or the moveToPosition method to move the drone to a specific position in the simulated environment.
