@@ -151,6 +151,7 @@ There are two sorts of flight simulator programs available, each designed for a 
 
 Some of the most popular flight simulators are:
 * Liftoff by Immersion RC
+* Gazebo
 * Velocidrone
 * FPV Freerider App
 * DRL Sim 3.0 Drone Racing Simulator
