@@ -125,7 +125,7 @@ The propeller of this form of VTOL remains vertical during take-off and landing,
 
 The rotors are housed in annular-shaped ducts in this form of VTOL. These VTOLs have a fast cruising speed and a good hovering efficiency[12].
 
-> **3.4.4- Tilt jet VTOL**
+> **3.4.4- Tilt Jet VTOL**
 
 This VTOL structure is comparable to the tilt-rotor in that it features jet engines on both corners of the horizontal wing that can shift from vertical to horizontal. These aircraft can readily do VTOL maneuvers[12].
 
