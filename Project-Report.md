@@ -710,12 +710,15 @@ All of the software tools that will be used in our system are listed below:
 ![WhatsApp Image 2023-01-02 at 05 16 45 (1)](https://user-images.githubusercontent.com/62307840/210191100-4c43ea0f-3434-45ad-ba25-1403d4eff2ed.jpeg)
 
 ### 5.4.2. User Interface Design
-#### 5.4.2.1 Target Detection User Interface
-![WhatsApp Image 2023-01-02 at 05 19 18](https://user-images.githubusercontent.com/62307840/210191163-fa0bc22e-2dac-4ec1-8f44-a815c7735f96.jpeg)
+#### 5.4.2.1 Object Detection User Interface
+![val_batch0_labels](https://user-images.githubusercontent.com/62307840/210923592-6a47e7c7-b55f-4413-86e9-06df77a7328f.jpg)
 #### 5.4.2.2 Takeoff Landing User Interface
 ![WhatsApp Image 2023-01-02 at 05 19 18 (1)](https://user-images.githubusercontent.com/62307840/210191196-d755150a-ef8f-4dba-b4ac-7081e8b7a7f2.jpeg)
 #### 5.4.2.3 Move On Path User Interface
 ![WhatsApp Image 2023-01-02 at 05 19 18 (2)](https://user-images.githubusercontent.com/62307840/210191213-6515204a-b022-4e7a-a60f-dfb23c7bb49d.jpeg)
+#### 5.4.2.4 All Setup of System 
+![Media Player 6 01 2023 06_19_58](https://user-images.githubusercontent.com/62307840/210923400-5d06b2b8-30a6-4427-a278-06785c97d0c1.png)
+
 
 # 6. References
 * Pix2Pix-Based Monocular Depth Estimation for Drones with Optical Flow on AirSim Tomoyasu Shimada,Hiroki Nishikawa.
@@ -725,7 +728,7 @@ All of the software tools that will be used in our system are listed below:
 # 7. Work Plan
 The image below shows our work plan describing the project completion tasks. During the project, we took care to distribute the work equally. We marked the completion of the process on the table.
 
-
+![wp](https://user-images.githubusercontent.com/62307840/210923003-a25910e6-ceb0-4a45-984b-82993a237e6c.png)
 
 
 
