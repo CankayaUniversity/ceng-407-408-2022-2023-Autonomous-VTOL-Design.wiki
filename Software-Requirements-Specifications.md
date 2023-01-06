@@ -24,6 +24,7 @@ Actor | An actor can be user like a drone.It can be also another software system
 AirSim | AirSim provides a high-fidelity, physics-based simulation of drones, which allows you to test and develop drone applications, such as autonomous flight, in a safe and cost-effective way.
 AirSim Python_Client | The AirSim Python client is a set of Python APIs that allows you to interact with the AirSim simulated environment. You can use these APIs to control the behavior of the simulated drone, as well as to retrieve data from the simulated environment, such as images, sensor readings, and pose information.
 PX4 | PX4 autopilot, an open source flight control software platform for drones. This allows you to use AirSim to simulate the flight of a drone controlled by a PX4 autopilot.
+Unreal Engine | Epic Games created the Unreal Engine gaming engine. It's a great tool for creating video games, but it's also been used to produce other sorts of interactive media, such as architectural visualizations and simulations.
 QGroundControl | QGroundControl is ground control station (GCS) software that allows you to monitor and control a drone in flight.
 VTOL Drone | AirSim API,  provides a set of methods and properties that allow you to control the drone's movement, orientation, and sensor readings, as well as to retrieve data from the simulated environment.
 
@@ -47,19 +48,41 @@ In the context of AirSim, PX4 and QGroundControl can be used to control and moni
 To use PX4 and QGroundControl with AirSim, it is necessary to install both PX4 and QGroundControl on your computer, and then configure them to communicate with the AirSim simulation. This can typically be done through the QGroundControl interface, by selecting the appropriate connection settings for the simulated vehicle. Once the connection is established, you should be able to control and monitor the simulated vehicle using QGroundControl, as you would with a real-world drone.
 
 ### 1.3.4. Overview of Functional Requirements
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-d8d18b16-7fff-b3f5-8a07-117eb5b186cc"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d84fd13d-7fff-67f1-9bdc-c71c8fff5313"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Use Case Title | Description
 -- | --
-Determining the initial coordinate | The point where the drone takes off in the coordinate plane
-Checkpoints assignment | It assigns points between the points to be visited autonomously on the map and provides system control over these points.
-Creating a path | It creates a path to the desired point by combining the checkpoints.
-Vertical landing | Vertical landing at the specified point
-vertical take off | landing vertically at the specified point
-Detecting vehicles | After the test flight, the locations of the vehicles are determined in the form of coordinates.
-Tracking of vehicles | Tracking of the determined vehicle after detection of vehicles
+Vertical takeoff | The point where the drone vertical takeoff in the ground
+Vertical landing | The point where the drone vertical landing in the ground
+Take Command from PX4 | The drone receives commands from the flight control system to start the missions
+Send Command to PX4 | The drone receives commands from the flight control system to finish the missions
+Capture Frame by Camera | Taking pictures of the environment using the drone's camera
+Detect Object | Detects objects in frames and gives their class
+Tracking Object | Tracks the identified and defined objects
+Move on Path | progress on the given path coordinates
+Showing system on simulation | showing the transactions in the simulation environment
+Taking frame drone | display drone in frame
+Taking Information from PX4 | Using parameters from PX4 flight control system in simulation
+Taking path Information from QGroundPlanner | Getting path coordinates from mission planner to show in simulation
+Take command from Drone | Getting the current position of the drone from the drone
+Send Command to Drone | Sending command to the drone to update the drone's mission
+Check Parameters | check all flight data and detect the problem
+Sending path information | sending the path coordinates to the drone
+Taking path info Qgroundplanner | Taking the path coordinate data to be sent to the drone from the mission planner
+Set initial point | Determining the initial point from which the drone will start the mission
+Sending coordinate information to PX4 | Sending coordinates to flight control system
+Create a path | determining the path in which the drone will perform the mission
+Start mission | The drone starts the designated mission
+Stop mission | The drone stops the designated mission
+Waypoint assumption | waypoints assigned to perform system control on the determined task path
+Defining mission in waypoint | move to a new mission on waypoints
 
-</div></b>
+</div></b><!--EndFragment-->
+</body>
+</html>
 
 ### 1.3.5. Limitations
 This system waits for the start command after the aircraft is positioned.Then, it completes its task by taking action according to the task input and doing what it needs to do. In other words, the aircraft is waiting for a mission input, and cannot decide its mission autonomously.In addition, it is not appropriate to sequentially carry out object tracking and flying tasks between designated points, since these are interdependent tasks, which may cause problems in object detection.There are some cases where this system requires limitations.
@@ -84,120 +107,327 @@ Limited support for sensor models: While AirSim includes support for a variety o
 # 2. Reference
 * https://microsoft.github.io/AirSim/
 * https://github.com/microsoft/AirSim/wiki
+* IEEE Computer Society. (2009). IEEE Standard for Information Technology—Systems Design— Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
+* Sommerville, I. (2016). Software engineering. Boston: Pearson Education Limited
 
 # 3. Specific Requirements
 ### 3.1.1 Use Case Diagram
 
-<img width="705" alt="Screen Shot 2023-01-01 at 03 42 46" src="https://user-images.githubusercontent.com/74077500/210179866-f253fb18-ced9-4a0a-ad2f-ec9e575fdb1b.png">
+![WhatsApp Image 2023-01-06 at 03 54 05](https://user-images.githubusercontent.com/62307840/210909880-ac7814ab-3c3d-45e8-85a0-3092d897faa3.jpeg)
 
-### 3.1.2. Drone Use Cases
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-ff99c655-7fff-75b1-4ad7-556246a0e037"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+### 3.1.2 Drone Use Case
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-6ff5236f-7fff-aefa-4251-c991f0224a27"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Use Case ID | 1
 -- | --
-Use Case Name | Set Initial Coordinates
-Precondition | system must be started and input must be entered
-Related Use Cases | Coordinates Settings
-Postcondition | the drone is successfully positioned at the first coordinate
-Main Flow | 1.The program is started2.initialPosition script works3.script takes initial position from user as input (A1)4.the drone is positioned
-Alternate Flows | <A1A.If no input is entered in the script, the program waits to be started and if it continues not, the aircraft starts the program in the most suitable coordinate.>
+Use Case Name | Send Command to PX4
+Precondition | system must be started.
+Related Use Cases | -
+Postcondition | The information of the drone was successfully transferred to the PX4 side
+Main Flow | 1.program started2.PX4 and simulation connected3.PX4 waiting for input to send status of drone(A1)4.The status of the drone is stated
+Alternate Flows | <A1A.If no input is entered in the script, the program waits to start and if the input is not continued, the drone sends its current state to the PX4.>
 
-</div><br /></b>
-
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-b7358b5e-7fff-981a-e21a-842468571448"><div dir="ltr" style="margin-left:0pt;" align="left">
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b9bc25cf-7fff-1192-b9f8-642a810bad42"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Use Case ID | 2
 -- | --
 Use Case Name | Vertical Takeoff
 Precondition | system must be started and input must be entered and engine has been started
-Related Use Cases | InitialCoordinates
+Related Use Cases | Send command to Drone, Set initial points,Sending Coordinates Info to PX4
 Postcondition | The drone successfully took off and reached the given altitude.
 Main Flow | 1.The program is started2.InitialPosition script works3.Engines are running4.Takeoff script works5.Raise to desired height(A1)
 Alternate Flows | <A1A.If the flight script runs again after the flight, it rises to a certain height during the vertical take-off and the system checks it. Then it rises to the desired height again..>
 
-</div><br /></b>
-
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-6283a70c-7fff-c465-7497-68e0637991cf"><div dir="ltr" style="margin-left:0pt;" align="left">
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-693f4221-7fff-57c3-4d6f-bdf0297eef3f"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Use Case ID | 3
 -- | --
 Use Case Name | Vertical landing
-Precondition | takeoff script must have worked
+Precondition | takeoff must have worked
 Related Use Cases | Vertical Takeoff
 Postcondition | The drone successfully lands vertically in its final position.
 Main Flow | 1.Takeoff command works2.Reaches its final position after following the designated path(A1)3.Engines are gradually turned off4.landing takes place and engines are turned off
 Alternate Flows | <A1A.If the flight script runs again after the flight, it rises to a certain height during the vertical take-off and the system checks it. Then it rises to the desired height again.>
 
-</div><br /></b>
-
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-71f63f43-7fff-181d-a609-d7e02c203059"><div dir="ltr" style="margin-left:0pt;" align="left">
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-61df1bba-7fff-fcda-e2f6-f1acc9cdfad2"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Use Case ID | 4
 -- | --
-Use Case Name | MoveOnPath
-Precondition | takeoff script must have worked
-Related Use Cases | -
+Use Case Name | Move on Path
+Precondition | The mission planner must create the mission and give the route to the flight control system.
+Related Use Cases | Sending Coordinate Information
+Postcondition | Makes a successful flight over the path created with checkpoints
+Main Flow | 1.Define the path that you want the drone to follow. This may involve specifying waypoints or other control points along the path.(A1)2.Set up any necessary variables or parameters for the simulation. This may include setting the starting position and orientation of the aerial vehicle, as well as any other parameters that you want to control.
+Alternate Flows | <A1A.The longer the path, the more battery consumption will increase, so it can land without completing the path.>
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-16e56573-7fff-27fb-77d4-41570e45c589"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Use Case ID | 5
+-- | --
+Use Case Name | Detect Vehicle
+Precondition | vertical takeoff must have worked
+Related Use Cases | send command to drone,Captures Frame by Camera
 Postcondition | Makes a successful flight over the path created with checkpoints
 Main Flow | 1.Define the path that you want the aerial vehicle to follow. This may involve specifying waypoints or other control points along the path.(A1)2.Set up any necessary variables or parameters for the simulation. This may include setting the starting position and orientation of the aerial vehicle, as well as any other parameters that you want to control.
 Alternate Flows | <A1A.The longer the path, the more battery consumption will increase, so it can land without completing the path.>
 
-</div><br /></b>
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-e57b7e96-7fff-7ad2-6f88-76a564fb4f56"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-### 3.2.1. QGroundControl
+Use Case ID | 6
+-- | --
+Use Case Name | Captures Frame by Camera
+Precondition | vertical takeoff must have worked
+Related Use Cases | -
+Postcondition | Makes a successful flight over the path created with checkpoints
+Main Flow | 1. Define the path that you want the aerial vehicle to follow. This may involve specifying waypoints or other control points along the path.(A1) 2. Set up any necessary variables or parameters for the simulation. This may include setting the starting position and orientation of the aerial vehicle, as well as any other parameters that you want to control.
+Alternate Flows | <A1A. The longer the path, the more battery consumption will increase, so it can land without completing the path.>
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-e9f0b3b0-7fff-6a9f-d50c-9d75094fa196"><div dir="ltr" style="margin-left:0pt;" align="left">
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+### 3.2.3.QGroundControl
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-16e56573-7fff-27fb-77d4-41570e45c589"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Use Case ID | 1
 -- | --
-Use Case Name | Coordinates Settings
+Use Case Name | Set Initial Point
 Precondition | Connect to the flight controller
-Related Use Cases | -
+Related Use Cases | Taking Path Info QGroundPlanner
 Postcondition | The home location is the point from which the unmanned vehicles coordinates are measured.
-Main Flow | 1.Open the mission Planner Screen2.Set the home location3.Add waypoints4.Set the altitude for each waypoints
-Alternate Flows | -
+Main Flow | 1. Open the mission Planner Screen 2. Set the home location
+Alternate Flows | - 
 
-</div></b>
-
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-aefd6de6-7fff-994f-9ba8-7772d3df69aa"><div dir="ltr" style="margin-left:0pt;" align="left">
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-16e56573-7fff-27fb-77d4-41570e45c589"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Use Case ID | 2
 -- | --
-Use Case Name | Checkpoints Assignments
+Use Case Name | Waypoint Assignments
 Precondition | Connect to the flight controller
-Related Use Cases | Coordinates Settings
-Postcondition | The unmanned vehicle will then follow the defined mission path and perform the actions associated with each checkpoint as it reaches them.
-Main Flow | 1.To create a checkpoint, you will need to add a waypoint to the mission plan. To do this, click on the "Add Waypoint" button in the Mission Planner screen and then click on the map to set the location.2.To set the action for the checkpoint, click on the waypoint in the Mission Planner screen and then click on the "Action" dropdown menu. From here, you can select the desired action or set of actions from the list of available options.(A1)
-Alternate Flows | A1<A.It was deemed appropriate to perform a system check after reaching the checkpoints.>
+Related Use Cases | Taking Path Info QGroundPlanner
+Postcondition | The drone will then follow the defined mission path and perform the actions associated with each checkpoint as it reaches them.
+Main Flow | 1.To create a waypoints, you will need to add a waypoint to the mission plan. To do this, click on the "Add Waypoint" button in the Mission Planner screen and then click on the map to set the location.2.To set the action for the checkpoint, click on the waypoint in the Mission Planner screen and then click on the "Action" dropdown menu. From here, you can select the desired action or set of actions from the list of available options.(A1)
+Alternate Flows | A1< A. It was deemed appropriate to perform a system check after reaching the checkpoints.>
 
-</div><br /></b>
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-caa06676-7fff-c844-68d6-a005c60c796e"><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-16e56573-7fff-27fb-77d4-41570e45c589"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Use Case ID | 3
 -- | --
 Use Case Name | Creating Path
 Precondition | Connect to the flight controller
-Related Use Cases | Checkpoints Assignments
+Related Use Cases | Waypoint Assignments
 Postcondition | The unmanned vehicle will then follow the defined mission path and perform the actions associated with each checkpoint as it reaches them.
 Main Flow | 1.Open the mission Planner Screen2.Set the home location3.Add waypoints(A1)4. Then click on the map to set the location.5.Execute the mission
 Alternate Flows | <A1A.If the final position is not given, the drone determines the closest position and starts the mission.>
 
-</div><br /></b>
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-16e56573-7fff-27fb-77d4-41570e45c589"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-### 3.2.2. PX4
+Use Case ID | 4
+-- | --
+Use Case Name | Sending Coordinate Information to PX4
+Precondition | Connect to the flight controller
+Related Use Cases |  
+Postcondition | Transferring coordinate data to flight control system
+Main Flow | QgroundControl connects with PX4 and constantly updates itself
+Alternate Flows |  
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-c5e16f11-7fff-2e7c-950f-ee5f55aa2558"><div dir="ltr" style="margin-left:0pt;" align="left">
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-16e56573-7fff-27fb-77d4-41570e45c589"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Use Case ID | 5
+-- | --
+Use Case Name | Defining Mission in Waypoint
+Precondition | Waypoint Assumption
+Related Use Cases | Sending Coordinate Information to PX4
+Postcondition | Mission changes can be defined within defined waypoints
+Main Flow | 1.Open the mission Planner Screen2. Open the mission page3. Then click on the map to set the waypoints.4.Defining a new mission
+Alternate Flows | -
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-16e56573-7fff-27fb-77d4-41570e45c589"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Use Case ID | 6
+-- | --
+Use Case Name | Start Mission
+Precondition | Waypoint Assumption,create a path
+Related Use Cases | Sending Coordinate Information to PX4,Vertical Takeoff
+Postcondition | If a path task is created with the defined waypoints, the start task command is transmitted to PX4
+Main Flow | Click the start mission button
+Alternate Flows | -
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-16e56573-7fff-27fb-77d4-41570e45c589"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Use Case ID | 7
+-- | --
+Use Case Name | Stop Mission
+Precondition | Start Mission
+Related Use Cases | Sending Coordinate Information to PX4,Vertical Landing
+Postcondition | If there is an error in the mission, it returns to the initial position with the stop mission button.
+Main Flow | 1-Drone move on path mission2-Error occurred in waypoints(A1)3-Click the stop mission button4-The drone landed at its initial point.
+Alternate Flows | A1<There may be no error during path but you can still stop the mission>
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+### 3.2.3.PX4
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-03c24961-7fff-64af-9734-0221dd844f42"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Use Case ID | 1
 -- | --
-Use Case Name | Tracking Vehicle
-Precondition | The vehicle to be tracked must be detected
-Related Use Cases | Detect Vehicle,Captures Frame
-Postcondition | It adjusts its own parameters according to the speed of the vehicle and follows the vehicle.
-Main Flow | 1.Taking images of the object to be tracked2.Verifying whether the vehicle is the same as the captured images3.The possible movements of the vehicle are extracted according to the outputs of the model.(A1)4. Follows the vehicle and continues the task
-Alternate Flows | <A1A.If the movements of the vehicle to be followed are irregular, it follows the vehicle in a way that does not lose it so that the model can work correctly.>
+Use Case Name | Take Command from Drone
+Precondition | The drone must be commanded to the flight control system
+Related Use Cases | Send Command to PX4
+Postcondition | the status of the drone is transmitted to the flight control system
+Main Flow | As long as the drone is operational, it communicates with the PX4
+Alternate Flows | -
 
-</div><br /></b>
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-8728e05d-7fff-9bbf-ecfa-f58d350e361c"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Use Case ID | 2
+-- | --
+Use Case Name | Send Command to Drone
+Precondition | There must be data changes inside the PX4
+Related Use Cases | Take Command to PX4,Sending Coordinate Information to PX4
+Postcondition | Mission changes are transmitted to the flight control system
+Main Flow | 1-Connects with QgroundPlanner via PX4 udp port2-Changes made in QGroundPlanner are not imported into PX4.
+Alternate Flows | -
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1ca2a853-7fff-c369-3c6b-fc05aa4f29a1"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Use Case ID | 3
+-- | --
+Use Case Name | Check Parameters
+Precondition | PX4 detects a mission change and a parameter change, it checks for it.
+Related Use Cases | Defining Mission in Waypoint
+Postcondition | It is made ready for flight by editing the parameters.
+Main Flow | 1-Mission change is detected2-PX4 command comes3-PX4 controls parameters
+Alternate Flows | -
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d0c5bba2-7fff-eb90-4ea5-02980584a8a4"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Use Case ID | 4
+-- | --
+Use Case Name | Sending path information
+Precondition | If the PX4 detects the coordinate change, it transmits the coordinates to the drone.
+Related Use Cases | Sending Coordinate Information to PX4
+Postcondition | The drone moves on the path according to the new coordinates given
+Main Flow | 1-Coordinates are arranged via mission planner(A1)2-Changes are transferred to PX4 via port
+Alternate Flows | A1<Even if no change is received, communication with PX4 can be established via the port.>
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-c4fb5330-7fff-0f1a-3bf6-9c8f0f12a7da"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Use Case ID | 5
+-- | --
+Use Case Name | Taking Path Info QGroundPlanner
+Precondition | Path is created using waypoints
+Related Use Cases | Create a path,Sending Coordinate Info PX4
+Postcondition | The coordinates and map information of the created path are transferred by the mission planner.
+Main Flow | 1-Path is created by assigning waypoints2-Path plan is created3-The path plan is sent to the PX4 flight control system
+Alternate Flows | -
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+### 3.2.4.AirSim
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-6c5e461f-7fff-50c7-ffd4-44c75c49fa62"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Use Case ID | 1
+-- | --
+Use Case Name | Showing System on Simulation
+Precondition | All actors of the system must be running their business
+Related Use Cases | All the use cases done by the drone
+Postcondition | All movements of the drone are shown in simulation
+Main Flow | 1-Selected environment is started from unreal engine(A1)2-The systems are started sequentially and the drone is positioned3-As the commands are entered, the movements of the drone are shown in the simulation.
+Alternate Flows | A1<the selected environment can be changed according to the mission>
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
 ## 3.3. Non-functional Requirements
 
