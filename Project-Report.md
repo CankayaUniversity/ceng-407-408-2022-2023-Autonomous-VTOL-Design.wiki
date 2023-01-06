@@ -705,11 +705,7 @@ All of the software tools that will be used in our system are listed below:
 > ![WhatsApp Image 2023-01-02 at 04 43 34](https://user-images.githubusercontent.com/62307840/210190882-fc90bd27-3d20-459c-a123-9248b780eece.jpeg)
 
 #### 5.4.1.4. Activity Diagram
->- Activity Diagram for Detection and Tracking Vehicle
-![WhatsApp Image 2023-01-02 at 05 12 48](https://user-images.githubusercontent.com/62307840/210190914-1b1759fe-a47b-4839-ba57-7986f3e20ac9.jpeg)
->- Activity Diagram for MoveOnPath
-![WhatsApp Image 2023-01-02 at 05 13 17](https://user-images.githubusercontent.com/62307840/210190964-7b2ef669-2d54-4b17-a3dd-a3d381748d24.jpeg)
-
+![Activity](https://user-images.githubusercontent.com/62307840/210918249-f10b6f99-679c-4953-a285-24e1b2761494.png)
 #### 5.4.1.5. Class Diagram
 
 ![WhatsApp Image 2023-01-02 at 05 16 15](https://user-images.githubusercontent.com/62307840/210191027-d238ec38-bf0f-46d9-9892-6800e9070c4f.jpeg)
