@@ -686,29 +686,23 @@ All of the software tools that will be used in our system are listed below:
 ##### 5.4.1.2.2. Hardware Requirements Specification
 > - Computer
 #### 5.4.1.3. Data Flow Diagram
-> - Context Diagram
-![WhatsApp Image 2023-01-02 at 04 42 19](https://user-images.githubusercontent.com/62307840/210190304-c4b54dfa-a488-4ced-918a-38450d441ff2.jpeg)
-> - DFD Level 1
-![WhatsApp Image 2023-01-02 at 04 59 57](https://user-images.githubusercontent.com/62307840/210190592-b0d06cd4-49a5-49ba-a58d-567a13635039.jpeg)
-> - DFD Level 2 for Vertical Takeoff 
->>>![WhatsApp Image 2023-01-02 at 05 00 34](https://user-images.githubusercontent.com/62307840/210190661-748b494a-eef4-4d8b-b619-0bbe3936253a.jpeg)
-> - DFD Level 2 for Coodinate Settings
-![WhatsApp Image 2023-01-02 at 04 42 26](https://user-images.githubusercontent.com/62307840/210190356-21a57e94-c0e4-42ee-916f-4d15a0d5974f.jpeg)
-> - DFD Level 2 for Defining Path
-![WhatsApp Image 2023-01-02 at 04 42 30](https://user-images.githubusercontent.com/62307840/210190605-425071c6-a835-47e9-9843-b06db843cdff.jpeg)
-> - DFD Level 2 for MoveOnPath
- ![WhatsApp Image 2023-01-02 at 05 04 52](https://user-images.githubusercontent.com/62307840/210190756-d38a483d-a17d-4116-87a8-6325e5eaba87.jpeg)
-> - DFD Level 2 for Vertical Landing
- ![WhatsApp Image 2023-01-02 at 04 42 36](https://user-images.githubusercontent.com/62307840/210190842-f1f73e8e-bcd1-4971-92b0-766398b3dd8d.jpeg)
+#### 5.4.1.3.1 Context Diagram
+![WhatsApp Image 2023-01-06 at 04 23 56 (1)](https://user-images.githubusercontent.com/62307840/210910765-1081a0b8-5256-4e45-a315-9263bc1f4e4d.jpeg)
+#### 5.4.1.3.2 DFD Level 1
+![WhatsApp Image 2023-01-06 at 04 30 07](https://user-images.githubusercontent.com/62307840/210911297-3d56f90e-7df4-4de8-b809-0e453a2964f5.jpeg)
+#### 5.4.1.3.3 DFD Level 2 For Vertical Takeoff
+![WhatsApp Image 2023-01-06 at 04 28 50](https://user-images.githubusercontent.com/62307840/210911421-337dc310-a72c-4d4c-b06c-8fdddff30775.jpeg)
+#### 5.4.1.3.4 DFD Level 2 For Move On Path
+![WhatsApp Image 2023-01-06 at 04 30 28](https://user-images.githubusercontent.com/62307840/210911474-9d3157c5-dd9e-4bc4-92d2-652c2324244e.jpeg)
+#### 5.4.1.3.5 DFD Level 2 For Tracking Object
+![WhatsApp Image 2023-01-06 at 04 30 47 (1)](https://user-images.githubusercontent.com/62307840/210911523-928c907b-6914-439a-a64d-e4ae88a68053.jpeg)
 
-> - DFD for Detection and Tracking Vehicle
-> ![WhatsApp Image 2023-01-02 at 04 43 34](https://user-images.githubusercontent.com/62307840/210190882-fc90bd27-3d20-459c-a123-9248b780eece.jpeg)
+
 
 #### 5.4.1.4. Activity Diagram
 ![Activity](https://user-images.githubusercontent.com/62307840/210918249-f10b6f99-679c-4953-a285-24e1b2761494.png)
 #### 5.4.1.5. Class Diagram
-
-![WhatsApp Image 2023-01-02 at 05 16 15](https://user-images.githubusercontent.com/62307840/210191027-d238ec38-bf0f-46d9-9892-6800e9070c4f.jpeg)
+![WhatsApp Image 2023-01-06 at 05 45 00](https://user-images.githubusercontent.com/62307840/210920135-029f1088-0fa2-461e-8a0c-a3d80e9a19eb.jpeg)
 ### 5.4.1.6. Sequence Diagram
 >- Sequence Diagram for Detection and Tracking Vehicle
 ![WhatsApp Image 2023-01-02 at 05 16 45](https://user-images.githubusercontent.com/62307840/210191067-8af2f3b5-c54e-4cdd-984c-548a0c3628c6.jpeg)
@@ -723,8 +717,13 @@ All of the software tools that will be used in our system are listed below:
 #### 5.4.2.3 Move On Path User Interface
 ![WhatsApp Image 2023-01-02 at 05 19 18 (2)](https://user-images.githubusercontent.com/62307840/210191213-6515204a-b022-4e7a-a60f-dfb23c7bb49d.jpeg)
 
+# 6. References
+* Pix2Pix-Based Monocular Depth Estimation for Drones with Optical Flow on AirSim Tomoyasu Shimada,Hiroki Nishikawa.
+* Near Real-Time Detection of Poachers from Drones in AirSim Elizabeth Bondi, Ashish Kapoor, Debadeepta Dey, James Piavis,nShital Shah, Robert Hannaford, Arvind Iyer, Lucas Joppa, Milind Tambe.
+* AirSim: High-Fidelity Visual and Physical Simulation for Autonomous Vehicles Shital Shah, Debadeepta Dey, Chris Lovett, Ashish Kapoor.
 
-
+# 7. Work Plan
+The image below shows our work plan describing the project completion tasks. During the project, we took care to distribute the work equally. We marked the completion of the process on the table.
 
 
 
