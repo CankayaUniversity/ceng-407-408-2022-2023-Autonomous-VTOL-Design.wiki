@@ -23,3 +23,6 @@ Prof. Dr. Ahmet COŞAR
 * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Software-Design-Description)
 * [Project Report ](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Project-Report)
 * [Project Report PDF](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Project-Report-PDF)
+* [Project Presentation] (https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Project-Presentation)
+* [Demo Video of Flight Simulation] (https://www.youtube.com/watch?v=F6tSeeGXCc4)
+* [Demo Video of Object Detection] (https://www.youtube.com/watch?v=9-b2AUaJXc8)
