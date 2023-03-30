@@ -32,7 +32,7 @@ In this SDD, we endeavored to offer a complete design description of the Autonom
 This section of system design comprises the system's architectural design, issue description, and which technologies will be employed in our project, as well as User Interface Design and Hardware Design. It also includes diagrams such as Sequence Diagrams, Activity Diagrams, Data Flow Diagrams, and Class Diagrams.
 ## 4.1. Architectural Design
 In this section, we presented the problem, technologies used, and several graphics to provide a greater understanding of our architectural design. As previously indicated, our system will perform three key roles. As a result, we will design an architecture that covers these responsibilities. Figure 1 depicts the fundamental structure of the Autonomous UAV VTOL System.
-!<img width="854" alt="Arch Design" src="https://user-images.githubusercontent.com/74077500/228982867-54e3e155-d653-4a57-89ec-dfa8a2d68b51.png">
+<img width="854" alt="Arch Design" src="https://user-images.githubusercontent.com/74077500/228982867-54e3e155-d653-4a57-89ec-dfa8a2d68b51.png">
 
 ### 4.1.1 Problem Definition 
 There are studies on image processing and target detection, which are used in many areas around the world. Simulating drone technology, which is used for purposes such as tracking natural disasters, land controls, separating targeted objects from other objects, is a method used to solve problems that may be encountered. It is necessary to simulate the process in order not to encounter possible disaster scenarios.
