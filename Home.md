@@ -17,7 +17,7 @@ Prof. Dr. Ahmet COŞAR
 # CONTENT
 
 * [Project Work Plan 407](https://docs.google.com/spreadsheets/d/1u-0Ddvhn6C6nEoKzoH2AzE5mcrRTiMjylJDpjanDgV0/edit?usp=sharing) 
-* [Project Work Plan 408](https://docs.google.com/spreadsheets/d/1u-0Ddvhn6C6nEoKzoH2AzE5mcrRTiMjylJDpjanDgV0/edit?usp=sharing) 
+* [Project Work Plan 408](https://docs.google.com/spreadsheets/d/1iYqKhjnxtHZBkUnOth22Yy26fq_fSdQqOvQ8DvZe3hk/edit#gid=0) 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Literature-Review)
 * [Software Requirements Specification(SRS)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Software-Requirements-Specifications)
 * [Project Web Page](https://ayberkaydemir8901.wixsite.com/vtol-drone-simulatio)
