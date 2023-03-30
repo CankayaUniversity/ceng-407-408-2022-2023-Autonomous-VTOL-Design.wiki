@@ -1,7 +1,5 @@
 # 1. Introduction
-A drone simulator called AirSim was created using the Unreal Engine. It is open-source, cross-platform, and supports hardware-in-the-loop with PX4 for physically and aesthetically accurate simulations, as well as software-in-the-loop simulation with well-known flight controllers like PX4 & ArduPilot. It is created as a plugin for Unreal that can be inserted into any Unreal setting.
-
-In order to test out deep learning, computer vision, and reinforcement learning algorithms for autonomous cars, it has developed AirSim as a platform for AI research. In order to accomplish this, AirSim additionally makes available platform-independent APIs for data retrieval and vehicle control.
+An UAV VTOL design has two different system parts. These are software and hardware. In this project, our team members which are at mechanical engineering work on hardware. Also we are work on software part. At the software part, we will use image processing and other fly configurations like mission planning, flight control and data transmission.
 
 ## 1.1. Purpose
 The goal of this software requirements specification (SRS) document is to offer a complete description of the requirements for a software system developed for image processing on UAVs (Unmanned Aerial Vehicles) and VTOLs (Vertical Takeoff and Landing). The system will be used to extract certain elements from pictures captured by a camera placed on a UAV VTOL platform. The system will be built to work with an existing platform that includes a Pixhawk flying controller, a Jetson Nano embedded computer, and a camera. The software system will be programmed to operate autonomously, allowing the UAV VTOL platform to fly and acquire photographs without human intervention. The software system's goal is to allow the UAV VTOL platform to independently recognize and categorize objects in real time. The software system will interpret photos obtained by the camera installed on the platform and extract certain information, such as the position, size, and orientation of items of interest. The software system will allow the UAV VTOL platform to carry out a variety of functions such as surveillance, monitoring, and mapping.
@@ -32,16 +30,16 @@ Term | Definition
 Actor | An actor can be user like a drone.It can be also another software system that interacts with the system
 PixHawk | Pixhawk is a well-known open-source flight controller for unmanned aerial vehicles (UAVs). A UAV's central processing unit is a compact, powerful microprocessor board that controls its movement and behavior.
 Jetson Nano| Jetson Nano is a compact, low-power computer targeted for AI and machine learning applications. It is part of the Jetson family of devices and was created by NVIDIA. It is widely utilized in robotics, autonomous cars, and edge computing, where it can execute complicated computations in real-time with minimal latency and great accuracy.
-PX4 | PX4 autopilot, an open source flight control software platform for drones. This allows you to use AirSim to simulate the flight of a drone controlled by a PX4 autopilot.
+PX4 | PX4 autopilot, an open source flight control software platform for drones. 
 Camera | A UAV VTOL camera is an imaging device that is installed on the unmanned aerial vehicle and used to take photos or video recordings during flight. These cameras are generally lightweight and tiny in order to have a minimal influence on the UAV's performance and mobility.
 QGroundControl | QGroundControl is ground control station (GCS) software that allows you to monitor and control a drone in flight.
-VTOL UAV | 
+VTOL UAV | A unmanned aerial vehicle (UAV) is an aircraft that may be remotely controlled or fly autonomously using pre-programmed flight plans, or a combination of the two.
 
 </div><br /></b>
 
 ### 1.3.3. User Characteristics
 #### 1.3.3.1. Drone
-In AirSim, you can control the behavior of a simulated drone using the AirSim API. The API provides a set of methods and properties that allow you to control the drone's movement, orientation, and sensor readings, as well as to retrieve data from the simulated environment.The behavior of the drone is given below:
+The behavior of the drone is given below:
 
 Movement: You can use the moveByVelocity method to move the drone in a certain direction at a specific speed, or the moveToPosition method to move the drone to a specific position in the simulated environment.
 
@@ -51,10 +49,16 @@ Sensor readings: You can use the getImuData method to retrieve the drone's IMU (
 
 Data from the simulated environment: You can use the getImage method to retrieve images from the drone's cameras, the getGpsLocation method to retrieve the drone's GPS location, and the getPose method to retrieve the drone's position and orientation
 
-#### 1.3.3.2. PX4 and QGroundControl
-In the context of AirSim, PX4 and QGroundControl can be used to control and monitor simulated drones and other vehicles within the simulator. This can be useful for testing and developing new drone applications and technologies in a simulated environment, without the need for physical hardware.
+#### 1.3.3.2. Jetson Nano and PixHawk
+The Jetson Nano and Pixhawk are two independent gadgets with distinct functions. The Jetson Nano is a compact, low-power computer developed for AI and deep learning applications, whereas the Pixhawk is an open-source hardware and software platform for unmanned aerial vehicle (UAV) control and navigation.
 
-To use PX4 and QGroundControl with AirSim, it is necessary to install both PX4 and QGroundControl on your computer, and then configure them to communicate with the AirSim simulation. This can typically be done through the QGroundControl interface, by selecting the appropriate connection settings for the simulated vehicle. Once the connection is established, you should be able to control and monitor the simulated vehicle using QGroundControl, as you would with a real-world drone.
+But, it is feasible to combine the Jetson Nano with Pixhawk in a UAV system to improve its capabilities. By analyzing sensor data, conducting object identification and recognition, and making decisions based on the processed data, Jetson Nano can give high-level autonomy to the UAV. Pixhawk, on the other hand, may be employed as the flight controller to ensure steady and dependable flying.
+
+A serial communication link is one technique to connect Jetson Nano to Pixhawk, in which Jetson Nano transmits orders to Pixhawk through a serial port and Pixhawk gives telemetry data back to Jetson Nano. This communication link allows the Jetson Nano to transmit orders to the Pixhawk, such as waypoint navigation or emergency landing, and the Pixhawk to relay telemetry data back to the Jetson Nano, such as altitude, speed, and GPS position.
+
+Another method for connecting the Jetson Nano and Pixhawk is to utilize the MAVLink protocol, which is a communication protocol used in UAV systems. Jetson Nano can transmit orders to Pixhawk using MAVLink messages, and Pixhawk can also provide telemetry data to Jetson Nano via MAVLink communications.
+
+The combination of the Jetson Nano with the Pixhawk can give a potent mix of AI capabilities and UAV control, enabling for more complicated and sophisticated applications in industries including as agriculture, surveying, and search and rescue.
 
 ### 1.3.4. Overview of Functional Requirements
 
@@ -96,15 +100,19 @@ Defining mission in waypoint | move to a new mission on waypoints
 ### 1.3.5. Limitations
 This system waits for the start command after the aircraft is positioned.Then, it completes its task by taking action according to the task input and doing what it needs to do. In other words, the aircraft is waiting for a mission input, and cannot decide its mission autonomously.In addition, it is not appropriate to sequentially carry out object tracking and flying tasks between designated points, since these are interdependent tasks, which may cause problems in object detection.There are some cases where this system requires limitations.
 
-Simulation accuracy: While AirSim aims to provide a high degree of realism in its simulations, it is not a perfect representation of the real world. There may be differences in the behavior of the simulated vehicle compared to a real-world counterpart.
+Processing Speed: Image processing necessitates a substantial amount of computational power and can be time-consuming, limiting the rate at which data can be processed and evaluated.
 
-Hardware requirements: AirSim simulations can be resource-intensive, and may require a powerful computer to run smoothly.
+Image Quality: The accuracy and reliability of image processing outputs might be affected by the quality of photos taken by the UAV. Bad lighting, camera settings, and camera hardware may all have an effect on the quality of the photographs recorded.
 
-Limited environments: AirSim currently only includes a limited number of environments for simulation, including urban and rural settings. It does not currently include a wide range of environments such as mountains or forests.
+Environmental Conditions: Weather, illumination, and topography may all have an influence on the quality of the photographs recorded and the accuracy of image processing outputs.
 
-No support for multirotor vehicles: AirSim currently only supports fixed-wing aircraft and ground vehicles, and does not support the simulation of multirotor vehicles such as quadrotors or hexacopters.
+Data Storage and Management: Large volumes of data are generated during image processing, which can be challenging to handle and store. The number and complexity of the data might also have an influence on the software's processing speed and performance.
 
-Limited support for sensor models: While AirSim includes support for a variety of sensors, it does not currently include support for all sensor types that may be found on real-world vehicles.
+Limited Data Types: UAV VTOL image processing software may have limited capacity to process various types of data, such as thermal or multispectral data.
+
+Accuracy and Precision: The precision and accuracy of image processing outputs are determined by the quality of the data acquired and the algorithms utilized by the program. Mistakes or errors in either might result in erroneous or untrustworthy findings.
+
+User Skill: Image processing using UAV VTOL software necessitates knowledgeable users who are adept at utilizing the program and understanding the findings. Inadequate user expertise can have an influence on the accuracy and dependability of the outcomes.
 
 ### 1.3.6. Dependency and Assumptions
 * We will assume that this system is used under the following assumptions and dependencies.
@@ -114,8 +122,8 @@ Limited support for sensor models: While AirSim includes support for a variety o
 * Using a temporary place in the simulation environment even if the coordinates on google maps belong to a real place
 
 # 2. Reference
-* https://microsoft.github.io/AirSim/
-* https://github.com/microsoft/AirSim/wiki
+* https://github.com/pixhawk
+
 * IEEE Computer Society. (2009). IEEE Standard for Information Technology—Systems Design— Software Design Descriptions. IEEE. New York: IEEE. IEEE Std 1016
 * Sommerville, I. (2016). Software engineering. Boston: Pearson Education Limited
 
@@ -420,7 +428,7 @@ Alternate Flows | -
 </body>
 </html>
 
-### 3.2.4.AirSim
+### 3.2.4. PixHawk
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-6c5e461f-7fff-50c7-ffd4-44c75c49fa62"><div dir="ltr" style="margin-left:0pt;" align="left">
