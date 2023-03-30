@@ -8,16 +8,21 @@ The goal of this software requirements specification (SRS) document is to offer 
 
 ## 1.2. Scope
 UAV VTOL system's software scope includes the creation of specific software systems to manage and operate the system's many components. Autonomous flying, picture processing, data transfer, and mission planning all require software systems. The following are included in the software scope:
--Flight Control.
--Image Processing.
--Mission Planning.
+ * Flight Control: The flight control software is in charge of managing the movement and behavior of the UAV VTOL. The software must be able to manage all of the physical components, including the flying controller, propulsion system, and power supply. It must also be able to accept and process sensor and other external inputs.
+
+ * Image Processing: The image processing software is in charge of evaluating and processing pictures acquired by the camera on the UAV VTOL. Certain properties, such as the position, size, and orientation of objects of interest, must be extracted by the program. It must also be able to categorize items and detect environmental changes.
+ * Data Transmission: The data transmission program is in charge of sending data and photos from the UAV VTOL to a ground control station or other external sources. The software must be capable of managing the communication system and ensuring safe and efficient data transmission.
+
+ * Mission Planning: The mission planning software is in charge of planning and carrying out UAV VTOL flights. The software must be able to generate flight routes, establish objectives, and operate the system's numerous components. It must also be capable of adapting to changing situations and completing the task safely and effectively.
+
 The software scope of a UAV VTOL system is important to the system's safe and efficient functioning. The software systems must be created to integrate with the physical components and allow the system to conduct a variety of activities independently. The software must be strong, dependable, and efficient, as well as adaptable to changing situations and surroundings.
 
 ## 1.3. Project Overview
-The autonomous VTOL Drone simulation project is designed to simulate autonomous drone systems. In this project, it is aimed to provide an environment where the planned tasks can be tested before they go into production. We aim to measure the success rate of the drone in the determined missions with various scenarios and to get the closest result of this rate to reality.The IDE, algorithm, and other relevant elements will be briefly discussed in this section. Additionally, crucial topics like User Characteristics and Overview of Functional Requirements will be mentioned, along with some generic phrases that will be utilized throughout the project.
+The autonomous VTOL UAV project is designed to perform the tasks specified autonomously. The missions planned in this project are intended to be explained by flight control equipment and camera systems. The IDE, algorithm, and other related elements will be briefly discussed in this section. In addition, important topics such as User Features and Functional Requirements Overview will be mentioned, as well as some general phrases that will be used throughout the project.
 
 ### 1.3.1. Product Perspective
-Different software environments and algorithms are used in our project: Target detection and target follow algorithms (object tracking methods) will perform an image processing using the cameras inside AirSim. It is aimed to write image processing algorithms on Python. Parameters need to be adjusted in order to make the flight autonomously. PX4 will be used for this. It will be added to the project as an API using the libraries in QGroundControl for dynamically adjusting the parameters. Since the simulation environment runs in Unreal Engine, the setting of the scenarios will be done using the C++ programming language.Various libraries (opencv, Scikit-learn, Keras) and IDEs (PyTorch, PyCharm and Kaggle) will be used to make it fly over the determined coordinates and for image processing algorithms.
+In the project, different algorithms and software environments will be used for autonomous data transfer, determination of flight path and tracking of objects. Target detection and target tracking algorithms (object tracking methods) will perform an image processing using the camera hardware. We will process the images in jatson nano and enable them to communicate with pixhawk. This is to use a communication protocol such as MAVLink, which is a messaging protocol designed for communication. MAVLink can be used to send commands to the Pixhawk such as take off, land or change altitude, and receive telemetry data such as GPS coordinates, altitude and battery level. MAVLink can also be used to transfer image or video data from the camera to the Jetson Nano for image processing.
+We will also support image processing algorithms with deep learning algorithms. We will use the Python programming language for all of these.
 
 ### 1.3.2. Glossary
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-317a0a4d-7fff-3ed3-e21b-1205f0c0fd92"><div dir="ltr" style="margin-left:0pt;" align="left">
@@ -25,12 +30,12 @@ Different software environments and algorithms are used in our project: Target d
 Term | Definition
 -- | --
 Actor | An actor can be user like a drone.It can be also another software system that interacts with the system
-AirSim | AirSim provides a high-fidelity, physics-based simulation of drones, which allows you to test and develop drone applications, such as autonomous flight, in a safe and cost-effective way.
-AirSim Python_Client | The AirSim Python client is a set of Python APIs that allows you to interact with the AirSim simulated environment. You can use these APIs to control the behavior of the simulated drone, as well as to retrieve data from the simulated environment, such as images, sensor readings, and pose information.
+PixHawk | Pixhawk is a well-known open-source flight controller for unmanned aerial vehicles (UAVs). A UAV's central processing unit is a compact, powerful microprocessor board that controls its movement and behavior.
+Jetson Nano| Jetson Nano is a compact, low-power computer targeted for AI and machine learning applications. It is part of the Jetson family of devices and was created by NVIDIA. It is widely utilized in robotics, autonomous cars, and edge computing, where it can execute complicated computations in real-time with minimal latency and great accuracy.
 PX4 | PX4 autopilot, an open source flight control software platform for drones. This allows you to use AirSim to simulate the flight of a drone controlled by a PX4 autopilot.
-Unreal Engine | Epic Games created the Unreal Engine gaming engine. It's a great tool for creating video games, but it's also been used to produce other sorts of interactive media, such as architectural visualizations and simulations.
+Camera | A UAV VTOL camera is an imaging device that is installed on the unmanned aerial vehicle and used to take photos or video recordings during flight. These cameras are generally lightweight and tiny in order to have a minimal influence on the UAV's performance and mobility.
 QGroundControl | QGroundControl is ground control station (GCS) software that allows you to monitor and control a drone in flight.
-VTOL Drone | AirSim API,  provides a set of methods and properties that allow you to control the drone's movement, orientation, and sensor readings, as well as to retrieve data from the simulated environment.
+VTOL UAV | 
 
 </div><br /></b>
 
