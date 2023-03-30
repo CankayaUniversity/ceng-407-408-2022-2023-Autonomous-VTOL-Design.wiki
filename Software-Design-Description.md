@@ -62,23 +62,7 @@ All of the software tools that will be used in our system are listed below:
 #### 4.1.2.2. Hardware Requirements Specification
 > - Computer
 ### 4.1.3. Data Flow Diagram
-> - Context Diagram
-![WhatsApp Image 2023-01-02 at 04 42 19](https://user-images.githubusercontent.com/62307840/210190304-c4b54dfa-a488-4ced-918a-38450d441ff2.jpeg)
-> - DFD Level 1
-![WhatsApp Image 2023-01-02 at 04 59 57](https://user-images.githubusercontent.com/62307840/210190592-b0d06cd4-49a5-49ba-a58d-567a13635039.jpeg)
-> - DFD Level 2 for Vertical Takeoff 
->>>![WhatsApp Image 2023-01-02 at 05 00 34](https://user-images.githubusercontent.com/62307840/210190661-748b494a-eef4-4d8b-b619-0bbe3936253a.jpeg)
-> - DFD Level 2 for Coodinate Settings
-![WhatsApp Image 2023-01-02 at 04 42 26](https://user-images.githubusercontent.com/62307840/210190356-21a57e94-c0e4-42ee-916f-4d15a0d5974f.jpeg)
-> - DFD Level 2 for Defining Path
-![WhatsApp Image 2023-01-02 at 04 42 30](https://user-images.githubusercontent.com/62307840/210190605-425071c6-a835-47e9-9843-b06db843cdff.jpeg)
-> - DFD Level 2 for MoveOnPath
- ![WhatsApp Image 2023-01-02 at 05 04 52](https://user-images.githubusercontent.com/62307840/210190756-d38a483d-a17d-4116-87a8-6325e5eaba87.jpeg)
-> - DFD Level 2 for Vertical Landing
- ![WhatsApp Image 2023-01-02 at 04 42 36](https://user-images.githubusercontent.com/62307840/210190842-f1f73e8e-bcd1-4971-92b0-766398b3dd8d.jpeg)
-
-> - DFD for Detection and Tracking Vehicle
-> ![WhatsApp Image 2023-01-02 at 04 43 34](https://user-images.githubusercontent.com/62307840/210190882-fc90bd27-3d20-459c-a123-9248b780eece.jpeg)
+<img width="418" alt="Screen Shot 2023-03-31 at 02 00 46" src="https://user-images.githubusercontent.com/74077500/228983336-8abbd526-d1fe-4eee-afef-12f120f0bcb9.png">
 
 ### 4.1.4. Activity Diagram
 ![Activity](https://user-images.githubusercontent.com/62307840/210918454-b1cee411-640f-49c3-b4f1-67e509e2fc96.png)
