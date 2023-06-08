@@ -28,3 +28,4 @@ Prof. Dr. Ahmet COŞAR
 * [Demo Video of Flight Simulation](https://www.youtube.com/watch?v=F6tSeeGXCc4)
 * [Demo Video of Object Detection](https://www.youtube.com/watch?v=9-b2AUaJXc8)
 * [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Project-Test-Plan)
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/408-Project-Report)
