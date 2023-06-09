@@ -29,3 +29,4 @@ Prof. Dr. Ahmet COŞAR
 * [Demo Video of Object Detection](https://www.youtube.com/watch?v=9-b2AUaJXc8)
 * [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Project-Test-Plan)
 * [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/408-Project-Report)
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Project-Poster)
