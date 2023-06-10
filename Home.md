@@ -30,3 +30,4 @@ Prof. Dr. Ahmet COŞAR
 * [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Project-Test-Plan)
 * [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/408-Project-Report)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/Project-Poster)
+* [Project Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Autonomous-VTOL-Design/wiki/408_DEMO_VIDEO)
